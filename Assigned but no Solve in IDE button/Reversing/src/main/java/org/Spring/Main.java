@@ -1,4 +1,4 @@
-import Java.util.scanner;
+import java.util.Scanner;
 
 class Main {
     static void main() {

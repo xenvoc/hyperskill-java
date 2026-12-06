@@ -10,6 +10,10 @@ class Main {
             nums.add(input % 10);
             input /= 10;
         }
+        ArrayList<Integer> numsRev = new ArrayList<>();
+        for (int i = 0; i < nums.length(); i++) {
+            numsRev.add(0, nums.get(i));
+        }
 
     }
 }
